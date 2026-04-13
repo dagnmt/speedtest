@@ -260,13 +260,13 @@ int main(int argc, char **argv) {
 
     if (argc == 1) {
 
-        printf("\nProgramos naudojimas: make run ARGS=\"[OPTIONS]\"\n\n");
+        printf("\nProgram usage: make run ARGS=\"[OPTIONS]\"\n\n");
         
-        printf("    -d <host>   Atliekamas parsiuntimo greicio testas\n");
-        printf("    -u <host>   Atliekamas issiuntimo greicio testas\n");
-        printf("    -b          Atspaudinamas geriausias serveris pagal naudotojo lokacija\n");
-        printf("    -l          Atspausdinama vartotojo vietove\n");
-        printf("    -a          Atliekamas visas testas automatiskai\n\n");
+        printf("    -d <host>   Run download speed test\n");
+        printf("    -u <host>   Run upload speed test\n");
+        printf("    -b          Find and print the best server based on users current location\n");
+        printf("    -l          Find and print users current location\n");
+        printf("    -a          Run fully automated test\n\n");
     
         return 0;
     }
